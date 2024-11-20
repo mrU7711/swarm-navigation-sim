@@ -1,0 +1,52 @@
+{
+  "description": "Sample obstacle configurations for the swarm navigation simulator",
+  "environments": {
+    "corridor": {
+      "name": "Narrow Corridor",
+      "obstacles": [
+        {"type": "circle", "center": [40.0, 30.0], "radius": 6.0},
+        {"type": "circle", "center": [40.0, 70.0], "radius": 6.0},
+        {"type": "circle", "center": [60.0, 30.0], "radius": 5.0},
+        {"type": "circle", "center": [60.0, 70.0], "radius": 5.0}
+      ]
+    },
+    "maze_simple": {
+      "name": "Simple Maze",
+      "obstacles": [
+        {"type": "circle", "center": [30.0, 50.0], "radius": 8.0},
+        {"type": "circle", "center": [50.0, 30.0], "radius": 7.0},
+        {"type": "circle", "center": [50.0, 70.0], "radius": 7.0},
+        {"type": "circle", "center": [70.0, 50.0], "radius": 6.0},
+        {"type": "circle", "center": [50.0, 50.0], "radius": 4.0}
+      ]
+    },
+    "scattered": {
+      "name": "Scattered Obstacles",
+      "obstacles": [
+        {"type": "circle", "center": [25.0, 25.0], "radius": 4.0},
+        {"type": "circle", "center": [25.0, 75.0], "radius": 3.5},
+        {"type": "circle", "center": [50.0, 50.0], "radius": 5.0},
+        {"type": "circle", "center": [75.0, 25.0], "radius": 4.5},
+        {"type": "circle", "center": [75.0, 75.0], "radius": 3.0},
+        {"type": "circle", "center": [40.0, 60.0], "radius": 3.0},
+        {"type": "circle", "center": [60.0, 40.0], "radius": 3.5},
+        {"type": "circle", "center": [35.0, 35.0], "radius": 2.5}
+      ]
+    },
+    "funnel": {
+      "name": "Funnel Passage",
+      "obstacles": [
+        {"type": "circle", "center": [50.0, 20.0], "radius": 10.0},
+        {"type": "circle", "center": [50.0, 80.0], "radius": 10.0},
+        {"type": "circle", "center": [45.0, 38.0], "radius": 3.0},
+        {"type": "circle", "center": [45.0, 62.0], "radius": 3.0},
+        {"type": "circle", "center": [55.0, 38.0], "radius": 3.0},
+        {"type": "circle", "center": [55.0, 62.0], "radius": 3.0}
+      ]
+    },
+    "open_field": {
+      "name": "Open Field (No Obstacles)",
+      "obstacles": []
+    }
+  }
+}

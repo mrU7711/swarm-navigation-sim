@@ -1,0 +1,58 @@
+# Swarm Navigation Simulator Configuration
+# ==========================================
+
+simulation:
+  # Time settings
+  dt: 0.05                    # Time step (seconds)
+  max_steps: 2000             # Maximum simulation steps
+  seed: 42                    # Random seed for reproducibility
+
+swarm:
+  num_agents: 30              # Number of agents in the swarm
+  spawn_radius: 5.0           # Initial spawn area radius
+  spawn_center: [10.0, 10.0]  # Initial spawn center position
+
+agent:
+  max_speed: 4.0              # Maximum agent speed (m/s)
+  max_acceleration: 2.0       # Maximum acceleration (m/s^2)
+  perception_radius: 8.0      # How far each agent can see (m)
+  mass: 1.0                   # Agent mass (kg)
+
+flocking:
+  # Reynolds flocking rule weights
+  separation_weight: 1.8      # Weight for separation force
+  alignment_weight: 1.0       # Weight for alignment force
+  cohesion_weight: 1.2        # Weight for cohesion force
+  separation_radius: 2.5      # Minimum distance between agents (m)
+  alignment_radius: 6.0       # Radius for velocity alignment (m)
+  cohesion_radius: 7.0        # Radius for cohesion grouping (m)
+
+navigation:
+  # Potential field parameters
+  attractive_gain: 1.5        # Attractive potential gain
+  repulsive_gain: 100.0       # Repulsive potential gain
+  repulsive_range: 4.0        # Obstacle influence range (m)
+  goal_tolerance: 1.5         # Distance to consider goal reached (m)
+
+  # Waypoints for the swarm to follow
+  waypoints:
+    - [80.0, 20.0]
+    - [70.0, 70.0]
+    - [20.0, 80.0]
+
+environment:
+  width: 100.0                # Environment width (m)
+  height: 100.0               # Environment height (m)
+  boundary_margin: 3.0        # Soft boundary margin (m)
+  boundary_force: 5.0         # Boundary repulsion strength
+
+visualization:
+  fps: 30                     # Frames per second
+  trail_length: 15            # Number of past positions to show
+  agent_size: 40              # Agent marker size
+  obstacle_color: "#d62728"   # Obstacle display color
+  agent_color: "#1f77b4"      # Agent display color
+  goal_color: "#2ca02c"       # Goal marker color
+  show_perception: false      # Show perception radius circles
+  show_velocity: true         # Show velocity vectors
+  figsize: [12, 10]           # Figure size in inches
